@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Phone</string>
+    <string name="tab_dialer">Bàn phím T9</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="filter_all">Tất cả</string>
+    <string name="filter_missed">Gọi nhỡ</string>
+    <string name="filter_outgoing">Gọi đi</string>
+    <string name="filter_incoming">Gọi đến</string>
+    <string name="filter_rejected">Từ chối</string>
+    <string name="call_action">Gọi điện</string>
+    <string name="delete_digit">Xóa số</string>
+    <string name="clear_all">Xóa tất cả</string>
+    <string name="t9_hint">Nhấn phím T9 để nhập số hoặc tìm tên</string>
+    <string name="empty_history_title">Chưa có lịch sử cuộc gọi</string>
+    <string name="empty_history_subtitle">Các cuộc gọi thực hiện từ bàn phím T9 hoặc đồng bộ từ máy sẽ hiển thị tại đây.</string>
+    <string name="sync_permission_title">Đồng bộ lịch sử &amp; danh bạ máy</string>
+    <string name="sync_permission_desc">Cấp quyền đọc nhật ký cuộc gọi và danh bạ để hiển thị đầy đủ lịch sử và tìm kiếm T9 theo tên.</string>
+    <string name="grant_permission">Cấp quyền</string>
+    <string name="call_detail_title">Chi tiết cuộc gọi</string>
+    <string name="copy_number">Sao chép số</string>
+    <string name="delete_call">Xóa khỏi lịch sử</string>
+    <string name="call_back">Gọi lại</string>
+    <string name="unknown_caller">Số chưa lưu</string>
+    <string name="today">Hôm nay</string>
+    <string name="yesterday">Hôm qua</string>
+    <string name="dtmf_on">Âm phím: Bật</string>
+    <string name="dtmf_off">Âm phím: Tắt</string>
+</resources>

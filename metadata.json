@@ -1,0 +1,6 @@
+{
+  "name": "Điện Thoại",
+  "description": "Ứng dụng gọi điện chỉ nhập bằng bàn phím T9 thông minh, hỗ trợ tìm kiếm danh bạ T9 tiếng Việt và lịch sử cuộc gọi đầy đủ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
